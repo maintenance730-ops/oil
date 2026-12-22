@@ -1,6 +1,6 @@
 {
-  "name": "ICN 오일 · 타이어 · 차량",
-  "short_name": "ICN 오일",
+  "name": "ICN Oil · Tire · Car",
+  "short_name": "ICN Oil",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -8,8 +8,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="ICN 오일">
-<title>ICN 오일 · 타이어 · 차량</title>
+<meta name="apple-mobile-web-app-title" content="ICN Oil">
+<title>ICN Oil · Tire · Car</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -28,15 +28,15 @@
 </style>
 </head>
 <body>
-<div id="splash"><img src="icon-192.png" alt=""><div class="spin"></div><div class="s" id="msg">불러오는 중…</div></div>
-<iframe id="app" title="ICN 오일 · 타이어 · 차량" allow="clipboard-write; web-share"></iframe>
+<div id="splash"><img src="icon-192.png" alt=""><div class="spin"></div><div class="s" id="msg">Loading…</div></div>
+<iframe id="app" title="ICN Oil · Tire · Car" allow="clipboard-write; web-share"></iframe>
 <script>
 (function () {
   // the web app itself (Google Apps Script) — it asks for the password on its first screen
   var URL_ = 'https://script.google.com/macros/s/AKfycbzH1unYBCLzG9ZUyYJ0fjm3wcu236PXmWKa7qEWhejg56xJjoGvIei_zxeJEomM4K4oQQ/exec';
   var f = document.getElementById('app'), msg = document.getElementById('msg');
   var timer = setTimeout(function () {
-    msg.textContent = navigator.onLine ? '아직 불러오는 중이에요… 잠시 뒤 다시 열어 주세요' : '인터넷 연결이 없어요';
+    msg.textContent = navigator.onLine ? 'Still loading… please open it again in a moment' : 'No internet connection';
   }, 12000);
   f.onload = function () { clearTimeout(timer); document.getElementById('splash').style.display = 'none'; f.style.display = 'block'; };
   f.src = URL_;
