@@ -39,7 +39,9 @@
     msg.textContent = navigator.onLine ? 'Still loading… please open it again in a moment' : 'No internet connection';
   }, 12000);
   f.onload = function () { clearTimeout(timer); document.getElementById('splash').style.display = 'none'; f.style.display = 'block'; };
-  f.src = URL_;
+  // a weekly check link (…/oil/?c=<token>) is handed on to the app
+  var c = new URLSearchParams(location.search).get('c') || '';
+  f.src = URL_ + (/^[A-Za-z0-9_-]{6,40}$/.test(c) ? '?c=' + c : '');
 })();
 </script>
 </body>
